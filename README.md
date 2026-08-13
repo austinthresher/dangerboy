@@ -1,3 +1,5 @@
+
+
 # Danger Boy
 
 Danger Boy is a Game Boy emulator written in C. It focuses on emulating the original DMG with cycle accurate timing. Compatibility is fairly high.
@@ -37,6 +39,8 @@ To build:
 ```
 git clone https://github.com/austinthresher/dangerboy
 cd dangerboy
+mkdir build
+cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
 make
 ```
